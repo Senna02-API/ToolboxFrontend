@@ -1,0 +1,51 @@
+.footer-section {
+  padding: 80px 0 40px;
+  background-color: var(--bg-dark, #050505);
+}
+
+.footer-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg, 
+    transparent 0%, 
+    rgba(59, 130, 246, 0.3) 50%, 
+    transparent 100%
+  );
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.1);
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #64748b; /* Slate 500 */
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #3b82f6;
+  padding-left: 4px;
+}
+
+.social-icon {
+  color: #64748b;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-icon:hover {
+  color: white;
+  transform: translateY(-3px);
+}
+
+.copyright-text {
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+}
+
+.footer-text{
+    color: #64748b;
+}

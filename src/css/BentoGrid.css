@@ -1,0 +1,89 @@
+.bento-section {
+  padding-top: 40px;
+}
+
+.bento-card {
+  background: rgba(15, 15, 15, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 28px;
+  padding: 32px;
+  height: 100%;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.bento-card:hover {
+  background: rgba(20, 20, 20, 0.6);
+  border-color: rgba(59, 130, 246, 0.3);
+  transform: translateY(-5px);
+}
+
+/* Icon Boxes */
+.icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.blue-bg { background: #3b82f6; box-shadow: 0 0 20px rgba(59, 130, 246, 0.2); }
+.purple-bg { background: #a855f7; box-shadow: 0 0 20px rgba(168, 85, 247, 0.2); }
+.orange-bg { background: #f97316; box-shadow: 0 0 20px rgba(249, 115, 22, 0.2); }
+.green-bg { background: #10b981; box-shadow: 0 0 20px rgba(16, 185, 129, 0.2); }
+
+.bento-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white;
+}
+
+.bento-card p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Specific UI Decorations */
+.placeholder-ui {
+  margin-top: 30px;
+  opacity: 0.1;
+}
+
+.ui-line {
+  height: 8px;
+  width: 100%;
+  background: white;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.ui-line.short { width: 60%; }
+
+.weather-stat {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 20px 30px;
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.temp {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: white;
+}
+
+.location {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #10b981;
+}
+
+.home-text{
+    color: #64748b;
+}

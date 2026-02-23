@@ -1,0 +1,75 @@
+.navbar-wrapper {
+  position: fixed;
+  top: 24px;
+  z-index: 1000;
+}
+
+.navbar-island {
+  background: rgba(15, 15, 15, 0.7); /* Dark semi-transparent */
+  backdrop-filter: blur(15px) saturate(160%);
+  -webkit-backdrop-filter: blur(15px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 10px 14px 10px 20px;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 750px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.brand-name {
+  color: white;
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: -0.5px;
+}
+
+.accent {
+  color: #3b82f6; /* Toolbox Blue */
+}
+
+.logo-icon {
+  background: #3b82f6;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.nav-brand:hover .logo-icon {
+  transform: rotate(15deg) scale(1.1);
+}
+
+.nav-link {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: white;
+}
+
+/* Custom Button to replace standard Bootstrap btn */
+.btn-custom {
+  background: white;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 16px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.btn-custom:hover {
+  background: #3b82f6;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(59, 130, 246, 0.4);
+}
+
+.btn-custom:active {
+  transform: scale(0.95);
+}
